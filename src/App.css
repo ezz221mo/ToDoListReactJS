@@ -1,0 +1,51 @@
+.App {
+    background:#191b1f;
+    display:flex ;
+     justify-content:center;
+     align-items:center;
+     height:100vh;
+     text-align:center;
+     direction: rtl;
+    }
+    .iconBtn,.todoCard {
+        transition: all .2s !important;
+    }
+    .iconBtn:hover {
+        background-color: rgb(172, 160, 160) !important;
+        box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.4) o !important;
+    }
+    .todoCard:hover {
+        padding-top: 20px;
+        padding-bottom: 20px;
+        box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.4) o !important;
+    }
+    @font-face {
+        font-family: Alexandria;
+        src: url("/public/Fonts/static/Alexandria-bold.ttf");
+        font-weight: 900;
+    }
+    @font-face {
+        font-family: Alexandria;
+        src: url("/public/Fonts/static/Alexandria-SemiBold.ttf");
+        font-weight: 800;
+    }
+    @font-face {
+        font-family: Alexandria;
+        src: url("/public/Fonts/static/Alexandria-Light.ttf");
+        font-weight: 700;
+    }
+    @font-face {
+        font-family: Alexandria;
+        src: url("/public/Fonts/static/Alexandria-Thin.ttf");
+        font-weight: 100;
+    }
+    @font-face {
+        font-family: Alexandria;
+        src: url("/public/Fonts/static/Alexandria-Regular.ttf");
+        font-weight:500;
+    }
+    @font-face {
+        font-family: Alexandria;
+        src: url("/public/Fonts/static/Alexandria-ExtraLight.ttf");
+        font-weight: 800;
+    }
